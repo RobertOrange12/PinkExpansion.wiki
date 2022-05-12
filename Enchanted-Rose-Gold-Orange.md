@@ -8,3 +8,7 @@ This is the stronger version of Rose Gold Orange, it would give you everything y
 
 ![Haste](https://user-images.githubusercontent.com/44909028/167976574-139fd5e5-4194-4a53-b6fb-6d87ac35c12b.png) Haste 05:00
 
+You can craft this by this recipe:
+
+![Enchanted Rose Gold Orange Craft](https://user-images.githubusercontent.com/44909028/167976847-1307b198-02fb-4c22-b354-26d28cb6978a.png)
+
