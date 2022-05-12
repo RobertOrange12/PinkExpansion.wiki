@@ -8,4 +8,9 @@ When crafted Rose Gold Orange will give you:
 
 ![Haste](https://user-images.githubusercontent.com/44909028/167974308-8af625db-91b4-455d-ac29-9920a561d21f.png) Haste 02:00
 
+You can craft this by this recipe:
+
+![Rose Gold Orange Craft](https://user-images.githubusercontent.com/44909028/167976965-50211419-7a76-4208-a888-636f84f59493.png)
+
+
 
